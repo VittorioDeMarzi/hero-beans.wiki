@@ -8,6 +8,15 @@
 - **User**: Coffee lovers who care about quality and ethical sourcing. Environmentally conscious consumers who prefer sustainable and fair trade products.
 - **Business Goal**: 
 
+### Extra Features (min 1, max 3):
+- 1. **Ranking** - top x products in the past x days
+- 2. **Coupon** – with fixed price or percentage, with expiry date
+- 3. **Bundle** – a bundle with options; cart-items and order-items can contain: Option? or Bundle?
+- Gift Card – not to implement; reason: is like a coupon
+- Referral program – not to implement; reason: high security risks
+- small feature: show if stock of a certain coffee is low
+
+
 ---
 ### Entities
 #### CoffeeItem 
