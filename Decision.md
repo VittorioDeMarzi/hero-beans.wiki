@@ -25,7 +25,7 @@ class CoffeeItem (
   price: Bigdecimal?,
   isAvailable: Boolean,
   roastLevel: RoastEnum,
-# 
+
   createdAt: LocalDateTime,
   updatedAt: LocalDateTime,
 )
@@ -41,6 +41,8 @@ class Option(
   rate: ?,
   product: Product,
   lowStock: String?,
+
+  updatedAt: LocalDateTime,
 )
 ```
 
