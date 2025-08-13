@@ -8,38 +8,49 @@
 - **User**: Coffee lovers aged who care about quality and ethical sourcing.Environmentally conscious consumers who prefer sustainable and fair trade products.
 - **Business Goal**: 
 
-
+---
+### Entities
 #### CoffeeItem 
 ```kotlin
 class CoffeeItem (
-  id: Long
-  name: String
-  description: String
-  sweetness: SweetName
-  acidity: AcidityEnum
-  taste: String
-  origin: OriginEnum
-  processingMethos: MethodEnum
-  options: List<SizeOption>
-  price: Bigdecimal?
-  isAvailable: Boolean
-  roastLevel: RoastEnum
+  id: Long,
+  name: String,
+  description: String,
+  sweetness: SweetName,
+  acidity: AcidityEnum,
+  taste: String,
+  origin: OriginEnum,
+  processingMethos: MethodEnum,
+  options: List<SizeOption>,
+  price: Bigdecimal?,
+  isAvailable: Boolean,
+  roastLevel: RoastEnum,
 # 
   createdAt: LocalDateTime,
-  updatedAt: LocalDateTime
+  updatedAt: LocalDateTime,
 )
 ```
 
 #### Option
 ```kotlin
 class Option(
-  id: Long
-  name: String
-  size: SizeEnum
-  quantity: Int
-  rate: ?
-  product: Product
-  lowStock: String?
+  id: Long,
+  name: String,
+  size: SizeEnum,
+  quantity: Int,
+  rate: ?,
+  product: Product,
+  lowStock: String?,
 )
+```
 
+#### Bundle
+```kotlin
+class Bundle (
+  id: Long,
+  name: String,
+  coffeeItems: List<Long>,
+  discountPercentage: Double,
+  isActive: Boolean
+)
 ```
