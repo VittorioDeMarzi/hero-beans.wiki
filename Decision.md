@@ -9,7 +9,7 @@
 - **Business Goal**: 
 
 
-- CoffeeItem 
+#### CoffeeItem 
 ```kotlin
 class CoffeeItem (
   id: Long
@@ -27,6 +27,19 @@ class CoffeeItem (
 # 
   createdAt: LocalDateTime,
   updatedAt: LocalDateTime
+)
+```
+
+#### Option
+```kotlin
+class Option(
+  id: Long
+  name: String
+  size: SizeEnum
+  quantity: Int
+  rate: ?
+  product: Product
+  lowStock: String?
 )
 
 ```
