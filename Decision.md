@@ -1,6 +1,6 @@
 ## Project Decisions
 
-### [13th August 2025](https://github.com/VittorioDeMarzi/hero-beans/wiki/13.-Aug.-2025)
+### [13th August 2025](https://github.com/VittorioDeMarzi/hero-beans/wiki/13th-August-2025)
 - **Project Goals**: Deliver a complete, working solution with clear team communication and testable code
 - **Codebase Approach**: Build from scratch, potentially reusing reviewed components from previous projects
 - **Pagination**: per page have 10 products **maximum**
