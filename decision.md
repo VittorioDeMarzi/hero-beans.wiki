@@ -12,6 +12,8 @@
 - 1. **Ranking** - top x products in the past x days
 - 2. **Coupon** – with fixed price or percentage, with expiry date
 - 3. **Bundle** – a bundle with options; cart-items and order-items can contain: Option? or Bundle?
+- 4. **Email** – send email to the user when order is confirmed
+- 5. **Discount** – send 10% discount if someone buys 10+ products
 - Gift Card – not to implement; reason: is like a coupon
 - Referral program – not to implement; reason: high security risks
 - small feature: show if stock of a certain coffee is low
