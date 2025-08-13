@@ -4,8 +4,8 @@
 - **Project Goals**: Deliver a complete, working solution with clear team communication and testable code
 - **Codebase Approach**: Build from scratch, potentially reusing reviewed components from previous projects
 - **Pagination**: per page have 10 products **maximum**
-- **Vision**: Build an online store dedicated exclusively to high-quality Fair Trade coffee Target Audience
-- **User**: Coffee lovers aged who care about quality and ethical sourcing.Environmentally conscious consumers who prefer sustainable and fair trade products.
+- **Vision**: Build an online store dedicated exclusively to high-quality Fair Trade coffee
+- **User**: Coffee lovers who care about quality and ethical sourcing. Environmentally conscious consumers who prefer sustainable and fair trade products.
 - **Business Goal**: 
 
 ---
