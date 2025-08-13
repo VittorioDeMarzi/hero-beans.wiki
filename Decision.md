@@ -7,3 +7,24 @@
 - **Vision**: Build an online store dedicated exclusively to high-quality Fair Trade coffee Target Audience
 - **User**: Coffee lovers aged who care about quality and ethical sourcing.Environmentally conscious consumers who prefer sustainable and fair trade products.
 - **Business Goal**: 
+
+
+
+```kotlin
+class CoffeItem (
+  id: Long
+  name: String
+  description: String
+  sweetness: SweetName
+  acidity: AcidityEnum
+  taste: String
+  origin: OriginEnum processingMethos: MethodEnum
+  options: List<SizeOption>
+  price: Bigdecimal?
+  isAvailable: Boolean roastLevel: RoastEnum
+
+  createdAt: LocalDateTime,
+  updatedAt: LocalDateTime
+)
+
+```
