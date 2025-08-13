@@ -8,7 +8,7 @@
     3. Testable code – Write code that is easy to test and maintain.
 - [x] Chose someone's project or not
   - **Decision**: We will not choose an existing project, but we may reuse certain parts from a previous mission after reviewing the code.
-- [ ] Discuss the domain (coffee: Product)
+- [x] Discuss the domain (coffee: Product)
   - **Decision**: 
     - `origin`
     - `flavor profile` {body, sweetness, acidity}
@@ -17,13 +17,10 @@
     - `description`
     - `categorize` {Espresso, Specials, Low-Caf, Instant & Capsules, Filter}
     - `intensity`
-- [ ] Discuss the domain (option)
+- [x] Discuss the domain (option)
   - **Decision**:
 	  - `quantity`
 	  - `rate`: `BigDecimal` for per kg
-- [ ] **Decision**: per page have 10 products **maximum**
-
-
 - [ ] Chose what features to implement
 - [ ] Make a detailed plan with enough buffer
 - [ ] -> start preparing for the presentation on 26.8.
