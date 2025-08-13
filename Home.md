@@ -1,3 +1,3 @@
 Welcome to the hero-beans wiki!
 
-[daily meeting]()
+[daily meeting](https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)
