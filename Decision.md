@@ -9,20 +9,22 @@
 - **Business Goal**: 
 
 
-
+- CoffeeItem 
 ```kotlin
-class CoffeItem (
+class CoffeeItem (
   id: Long
   name: String
   description: String
   sweetness: SweetName
   acidity: AcidityEnum
   taste: String
-  origin: OriginEnum processingMethos: MethodEnum
+  origin: OriginEnum
+  processingMethos: MethodEnum
   options: List<SizeOption>
   price: Bigdecimal?
-  isAvailable: Boolean roastLevel: RoastEnum
-
+  isAvailable: Boolean
+  roastLevel: RoastEnum
+# 
   createdAt: LocalDateTime,
   updatedAt: LocalDateTime
 )
