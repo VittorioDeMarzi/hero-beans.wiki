@@ -9,7 +9,8 @@
 ### Conventions & Decision
 
 - [Daily meeting](https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
-- [Decision](https://github.com/VittorioDeMarzi/hero-beans/wiki/Decision)
+- [Decisions](https://github.com/VittorioDeMarzi/hero-beans/wiki/Decision)
+- [Delivery & Shipping](https://github.com/VittorioDeMarzi/hero-beans/wiki/Shipping-Delivery)
 
 ---
 
