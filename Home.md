@@ -1,6 +1,6 @@
 ### Concept
-1. What is [Hero Beans Concept](https://github.com/VittorioDeMarzi/hero-beans/wiki/Concept)?
-### Documentations
+1. What is [Hero Beans' Concept](https://github.com/VittorioDeMarzi/hero-beans/wiki/Concept)?
+### Documentation
 - [`.env`](https://github.com/VittorioDeMarzi/hero-beans/wiki/Dotenv-Config) config
 - [Password Encoder](https://github.com/VittorioDeMarzi/hero-beans/wiki/PasswordEncoder-%E2%80%93-Secure-Password-Handling)
 
