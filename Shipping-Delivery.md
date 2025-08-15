@@ -8,9 +8,9 @@
 - status: pending, paid, processing, shipped, in_transit, shipped
 
 ## Fees
-≤ 2 kg | €5.90
-2-5 kg | €6.90
-free shipping > 60€ total    
+- ≤ 2 kg | €5.90
+- 2-5 kg | €6.90
+- free shipping > 60€ total    
 
 ## How to Add Shipping Fees in Stripe
 - Calculates `items_total` + `shipping_fee`
