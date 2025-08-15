@@ -1,5 +1,11 @@
 # Golden Rules 1.0
 
+**1. If you decide, give a reason.** <br/>
+**2. Be open and clear when communicating.** <br/>
+**3. Share before doing.** <br/>
+**4. Don't follow others, but follow your path.** <br/>
+**5. Believe in our team - don't compare to others, but to your old self.** <br/>
+**6. Be respectful.** <br/>
 
 ## What matters to us?
 - Vito: 
@@ -17,8 +23,8 @@
   - she is happy to follow, but the arguments have to be clear
   - do not stick with best practice, but follow our decision
 - Petra:
-  - be proud of what we have accomplished and own our choices
-  - equality
+  - be proud/positive of what we have accomplished and own our choices
+  - equal roles
 
 ## Identify situations you want to avoid or encourage.
 - Vito:
