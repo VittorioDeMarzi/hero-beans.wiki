@@ -14,3 +14,7 @@
 ---
 
 ### Sprints
+- [Sprint 1] (https://github.com/VittorioDeMarzi/hero-beans/wiki/spint-1)<br>
+- [Sprint 2] (https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
+- [Sprint 3] (https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
+- [General Deliverables] (https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
