@@ -1,5 +1,5 @@
 ### background 
-We have decided to develop business logic based on the background setting below.
+We have decided to develop our business logic based on the points below.
 
 ```
 We're a small Berlin-based team deeply in love with coffee. Our beans are from the finest origins around the world and roasted with care to unlock their unique character. From delicate floral notes to rich chocolate depths, we craft flavors that inspire.
@@ -8,7 +8,7 @@ Our mission isn't just to sell coffee — it's to bring you the spirit of a city
 
 1. We operate a small local business.
 2. **Hero Beans** is an e-commerce platform where a **fictional character, "Ann"**, sources and roasts coffee beans she loves and sells them.
-3. We currently sell only **coffee beans**.
+3. We currently sell only 10-20 **coffee beans** packaged in 250, 500 and 1000 gram formats.
 4. We currently only accept orders from Berlin area. However, we aspire to expand throughout Germany.
 
 ### **Hero Beans**
