@@ -3,6 +3,9 @@
 - for now, we only deliver in Berlin and we have standard DHL prices
 - we are planning to expand Germany-wide
 - to plan ahead, we use postal code detection to check if shipment fee is Berlin wide or Germany wide
+- we are planning to implement DHL API, but for now we have decided to mock delivery
+- Order should contain: status, shippedAt, deliveredAt
+- status: pending, paid, processing, shipped, in_transit, shipped
 
 ## How to Add Shipping Fees in Stripe
 - Calculates `items_total` + `shipping_fee`
@@ -37,5 +40,25 @@ fun calculateTotalAmount(itemTotalCents: Long, address: Address): Long {
 
     val shippingFee = if (isBerlin(address)) berlinFee else germanyFee
     return itemTotalCents + shippingFee
+}
+
+// to mock the shipping of Order
+fun updateShippingStatuses() {
+    val now = Instant.now()
+    
+    for (order in orders) {
+        val daysSinceShip = Duration.between(order.shippedAt, now).toDays()
+        
+        order.status = when {
+            daysSinceShip >= 2 -> {
+                order.deliveredAt = now
+                "delivered"
+            }
+            daysSinceShip >= 1 -> "in_transit"
+            else -> "shipped"
+        }
+        
+        println("Order ${order.id} is now '${order.status}'")
+    }
 }
 ```
