@@ -6,7 +6,7 @@
 - **Pagination**: per page have 10 products **maximum**
 - **Vision**: Build an online store dedicated exclusively to high-quality Fair Trade coffee
 - **User**: Coffee lovers who care about quality and ethical sourcing. Environmentally conscious consumers who prefer sustainable and fair trade products.
-- **Business Goal**: 
+- **Business Goal**: related with the [concept](https://github.com/VittorioDeMarzi/hero-beans/wiki/Concept)
 
 ### Extra Features (min 1, max 3):
 - 1. **Ranking** - top x products in the past x days
