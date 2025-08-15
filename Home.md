@@ -14,7 +14,7 @@
 ---
 
 ### Sprints
-- [Sprint 1] (https://github.com/VittorioDeMarzi/hero-beans/wiki/spint-1)<br>
-- [Sprint 2] (https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
-- [Sprint 3] (https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
-- [General Deliverables] (https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
+- [Sprint 1](https://github.com/VittorioDeMarzi/hero-beans/wiki/Sprint-1-%E2%80%90-Project-Setup-&-Development-Environment)<br>
+- [Sprint 2](https://github.com/VittorioDeMarzi/hero-beans/wiki/Sprint-2-%E2%80%90-Feature-Development-&-Production-Readiness)<br>
+- [Sprint 3](https://github.com/VittorioDeMarzi/hero-beans/wiki/Sprint-3-%E2%80%90-Performance-Optimization-&-Scalability-Planning)<br>
+- [General Deliverables](https://github.com/VittorioDeMarzi/hero-beans/wiki/Deliverables)<br>
