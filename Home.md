@@ -8,7 +8,7 @@
 
 ### Conventions & Decision
 
-- [Ground Rules](https://github.com/VittorioDeMarzi/hero-beans/wiki/Ground-Rules-1.0)
+- [Ground Rules 1.0](https://github.com/VittorioDeMarzi/hero-beans/wiki/Ground-Rules-1.0)
 - [Daily meeting](https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
 - [Decisions](https://github.com/VittorioDeMarzi/hero-beans/wiki/Decision)
 - [Delivery & Shipping](https://github.com/VittorioDeMarzi/hero-beans/wiki/Shipping-Delivery)
