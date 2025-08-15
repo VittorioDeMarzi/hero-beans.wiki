@@ -1,11 +1,16 @@
 # Shipping & Delivery
 
-- for now, we only deliver in Berlin and we have standard DHL prices
+- for now, we only deliver in Berlin and we have standard prices
 - we are planning to expand Germany-wide
+- we are planning to implement [DHL API](https://developer.dhl.com/api-reference/shipment-tracking#get-started-section/), but for now we have decided to mock delivery
 - to plan ahead, we use postal code detection to check if shipment fee is Berlin wide or Germany wide
-- we are planning to implement DHL API, but for now we have decided to mock delivery
 - Order should contain: status, shippedAt, deliveredAt
 - status: pending, paid, processing, shipped, in_transit, shipped
+
+## Fees
+≤ 2 kg | €5.90
+2-5 kg | €6.90
+free shipping > 60€ total    
 
 ## How to Add Shipping Fees in Stripe
 - Calculates `items_total` + `shipping_fee`
@@ -21,7 +26,8 @@
   - Shipping fee
   - Total
 
-```data class Address(
+```
+data class Address(
     val street: String,
     val postalCode: String,
     val city: String,
