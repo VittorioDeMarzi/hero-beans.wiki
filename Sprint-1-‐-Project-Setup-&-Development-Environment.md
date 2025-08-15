@@ -1,0 +1,8 @@
+- [x] Decide on a team name and project name — they must be the same (This name will be used for your GitHub repository, presentations, and documentation.)
+- [x] Create development documentation (code conventions, branching strategy, commit message format, etc.)
+ - docs/DEVELOPMENT_GUIDE_README.md
+- [x] Establish and apply a code review process (including a PR template)
+ - docs/PULL_REQUEST_TEMPLATE.md
+- [x] Set up CI (e.g., GitHub Actions for automated build and test)
+ - AWS CodePipeline, CodeBuild, CodeDeploy
+- [x] Deploy a basic "Hello World" API to a cloud environment
