@@ -20,9 +20,10 @@ class Order(
 @Embeddable
 class AddressSnapshot(
     val street: String,
+    val number: String,
     val city: String,
-    val zip: String,
-    val country: String
+    val postalCode: String,
+    val countryCode: String,
 )
 ```
 ### Problems
@@ -32,7 +33,27 @@ class AddressSnapshot(
 
 ## Second Iteration
 ### Idea
+- unidirectional relationship with Member
 - allow for multiple addresses per user
 - limit to 5 inside the address service
 - do not differentiate between billing and shipping for now
-- allow lables for "Work", "Home" etc.
+- allow labels for "Work", "Home" etc.
+
+e.g.:
+```
+@Entity
+class Order(
+    @Embedded val address: AddressSnapshot,
+    @Id @GeneratedValue val id: Long,
+)
+
+// snapshot
+@Embeddable
+class AddressSnapshot(
+    val street: String,
+    val number: String,
+    val city: String,
+    val postalCode: String,
+    val countryCode: String,
+)
+```
