@@ -1,15 +1,18 @@
-### Concept
+### Our Concept
 1. What is [Hero Beans' Concept](https://github.com/VittorioDeMarzi/hero-beans/wiki/Concept)?
+
+---
+
 ### Documentation
 - [`.env`](https://github.com/VittorioDeMarzi/hero-beans/wiki/Dotenv-Config) config
 - [Password Encoder](https://github.com/VittorioDeMarzi/hero-beans/wiki/PasswordEncoder-%E2%80%93-Secure-Password-Handling)
 
 ---
 
-### Conventions & Decision
+### Conventions & Decisions
 
 - [Ground Rules 1.0](https://github.com/VittorioDeMarzi/hero-beans/wiki/Ground-Rules-1.0)
-- [Daily meeting](https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
+- [Daily meetings](https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
 - [Decisions](https://github.com/VittorioDeMarzi/hero-beans/wiki/Decision)
 - [Delivery & Shipping](https://github.com/VittorioDeMarzi/hero-beans/wiki/Shipping-Delivery)
 
