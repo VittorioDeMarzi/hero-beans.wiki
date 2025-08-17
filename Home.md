@@ -6,6 +6,9 @@
 ### Documentation
 - [`.env`](https://github.com/VittorioDeMarzi/hero-beans/wiki/Dotenv-Config) config
 - [Password Encoder](https://github.com/VittorioDeMarzi/hero-beans/wiki/PasswordEncoder-%E2%80%93-Secure-Password-Handling)
+- [Global Exception Handler](https://github.com/VittorioDeMarzi/hero-beans/wiki/Global-Exception-Handler)
+- [Single Point of Failure](https://github.com/VittorioDeMarzi/hero-beans/wiki/SPOF-(Single-Point-of-Failure))
+- [C10k Problem](https://github.com/VittorioDeMarzi/hero-beans/wiki/C10k-problem)
 
 ---
 
@@ -15,6 +18,7 @@
 - [Daily meetings](https://github.com/VittorioDeMarzi/hero-beans/wiki/daily-meeting)<br>
 - [Decisions](https://github.com/VittorioDeMarzi/hero-beans/wiki/Decision)
 - [Delivery & Shipping](https://github.com/VittorioDeMarzi/hero-beans/wiki/Shipping-Delivery)
+- [Address](https://github.com/VittorioDeMarzi/hero-beans/wiki/Address)
 
 ---
 
