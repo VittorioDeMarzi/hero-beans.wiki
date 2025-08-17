@@ -3,6 +3,9 @@
 - Traditional servlet containers (Tomcat, Jetty, Undertow in blocking mode) spawn a thread per request. With 10,000 concurrent connections, you’d need 10,000 threads → massive context switching, high memory.
 - MySQL connections are also expensive: each open JDBC connection uses memory and OS resources.
 
+## Disclaimer
+"Avoid adopting technologies just to solve problems that haven’t happened yet." – This documentation is not the ultimate guide to follow. Test, leverage, decide - don't follow blindly. 
+
 ## Testing Tools
 * Apache JMeter – classic, heavy but feature-rich.
 * **k6**– modern, simple to script (JavaScript DSL).
