@@ -1,2 +1,0 @@
-We decided to build a coffee e-commerce platform and completed the initial setup on [August 12, 2025]().<br>
-On the [13th](https://github.com/VittorioDeMarzi/hero-beans/wiki/13th-August-2025), we documented our project scope and defined the key business entities.
