@@ -9,6 +9,7 @@
 - [Global Exception Handler](https://github.com/VittorioDeMarzi/hero-beans/wiki/Global-Exception-Handler)
 - [Single Point of Failure](https://github.com/VittorioDeMarzi/hero-beans/wiki/SPOF-(Single-Point-of-Failure))
 - [C10k Problem](https://github.com/VittorioDeMarzi/hero-beans/wiki/C10k-problem)
+- [WebMvcConfigurer](https://github.com/VittorioDeMarzi/hero-beans/wiki/WebMvcConfigurer)
 
 ---
 
