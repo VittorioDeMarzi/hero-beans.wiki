@@ -1,5 +1,18 @@
 This guide explains how we enabled automatic timestamp auditing in our JPA entities, why we use lateinit with restricted setters.
 
+## Why we chose @CreatedDate / @LastModifiedDate over @CreationTimestamp / @UpdateTimestamp
+1. Ease of testing & control
+  - @CreatedDate / @LastModifiedDate:
+    - You can inject custom values (e.g., mock Clock) for reproducible tests.
+  - @CreationTimestamp / @UpdateTimestamp:
+    - Harder to override in tests because it’s generated at the DB level.
+
+2. Framework portability
+  - @CreatedDate / @LastModifiedDate:
+    - These are Spring Data annotations, not tied to Hibernate. If you later switch from Hibernate to EclipseLink or another JPA provider, your auditing will still work.
+  - @CreationTimestamp / @UpdateTimestamp:
+    - These are Hibernate-only annotations. If you ever move away from Hibernate, you’ll lose this functionality.
+
 ## What changed
 
 * Enabled Spring Data JPA Auditing so dates are filled automatically.
