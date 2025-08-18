@@ -11,6 +11,7 @@
 - [C10k Problem](https://github.com/VittorioDeMarzi/hero-beans/wiki/C10k-problem)
 - [WebMvcConfigurer](https://github.com/VittorioDeMarzi/hero-beans/wiki/WebMvcConfigurer)
 - [Spring-Data-JPA-Auditing](https://github.com/VittorioDeMarzi/hero-beans/wiki/Spring-Data-JPA-Auditing)
+- [CI Workflow](https://github.com/VittorioDeMarzi/hero-beans/wiki/CI-Workflow-%E2%80%94-Detailed-Documentation)
 
 ---
 
