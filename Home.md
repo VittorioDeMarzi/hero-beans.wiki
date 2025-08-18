@@ -21,7 +21,7 @@
 - [Decisions](https://github.com/VittorioDeMarzi/hero-beans/wiki/Decision)
 - [Delivery & Shipping](https://github.com/VittorioDeMarzi/hero-beans/wiki/Shipping-Delivery)
 - [Address](https://github.com/VittorioDeMarzi/hero-beans/wiki/Address)
-- [DB IDs](https://github.com/VittorioDeMarzi/hero-beans/wiki/DB-IDs)
+- [Entity IDs](https://github.com/VittorioDeMarzi/hero-beans/wiki/DB-IDs)
 
 ---
 
