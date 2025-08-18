@@ -12,8 +12,7 @@ Our mission isn't just to sell coffee — it's to bring you the spirit of a city
 4. We currently only accept orders from **Berlin** area. However, we aspire to expand throughout Germany.
 
 ### **Hero Beans**
-The fictional character "Ann" values the quality and taste of coffee and wants the details that each coffee possesses to be reflected.<br>
-We decided to make the `Coffee` entity’s options mimic those of the [referenced options](https://thebarn.de/products/juanachute-anaerobic) as closely as possible.
+The fictional character "Ann" values the quality and taste of coffee and wants the details that each coffee possesses to be reflected.
 
 ### **User**
 - Coffee lovers who care about quality.<br>
