@@ -30,7 +30,7 @@ implementation("io.github.microutils:kotlin-logging-jvm:3.0.5")
 }
 ```
 
-## 4. **Base configuration **(`application.properties`)
+## **4. Base configuration** (`application.properties`)
 ```Kotlin
 # Global level
 logging.level.root=INFO
