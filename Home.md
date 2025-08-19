@@ -13,7 +13,7 @@
 - [Spring-Data-JPA-Auditing](https://github.com/VittorioDeMarzi/hero-beans/wiki/Spring-Data-JPA-Auditing)
 - [CI Workflow](https://github.com/VittorioDeMarzi/hero-beans/wiki/CI-Workflow-%E2%80%94-Detailed-Documentation)
 - [Swagger OpenAPI for Hero Beans](https://github.com/VittorioDeMarzi/hero-beans/wiki/Swagger-OpenAPI-for-Hero-Beans)
-
+- [Simple Logging](https://github.com/VittorioDeMarzi/hero-beans/wiki/Simple-Logging)
 ---
 
 ### Conventions & Decisions
