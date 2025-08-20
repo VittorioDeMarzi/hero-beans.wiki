@@ -1,3 +1,5 @@
+[Resource](https://aws.amazon.com/compare/the-difference-between-mysql-vs-postgresql/#:~:text=Summary%20of%20differences%3A%20PostgreSQL%20vs%20MySQL,-Category&text=MySQL%20has%20limited%20support%20of,stored%20procedures%20in%20multiple%20languages.)
+
 ## Both MySQL & PostgreSQL
 - **relational database management** system where you can store tables with columns and rows
 - use **SQL**
