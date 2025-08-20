@@ -33,6 +33,9 @@
   - has built-in concurrency control that does not require read-write locks
 - supports custom enumerated data type
 
-## What we chose?
+## What did we chose?
+
+## Amazon RDS
+- tasks: managing time-consuming database administration tasks, including backups, upgrades, software patching, performance improvements, monitoring, scaling, and replication
 
 
