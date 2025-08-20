@@ -2,3 +2,4 @@
 - [August 13, 2025](https://github.com/VittorioDeMarzi/hero-beans/wiki/13th-August-2025): We documented our project scope and defined the key business entities.
 - [August 14, 2025](): Preparing for the presentation of our initial decisions & progress.
 - [August 18, 2025](https://github.com/VittorioDeMarzi/hero-beans/wiki/Daily-18.08): Setting weekly TODOs and daily tasks.
+- [August 19, 2025](https://github.com/VittorioDeMarzi/hero-beans/wiki/19.08.)
