@@ -55,14 +55,145 @@ catch (ex: Exception) {log.error(ex) { "Failed order id=$id" }}
 }
 ```
 
+## GlobalExceptionHandler
+### Responsibilities
+
+* Centralize all error logging and error responses.
+* Log one error per request (avoid duplicates), with correlation id and request path.
+
+## CorrelationIdFilter
+Adds or generates an `X-Correlation-Id` for each request.
+It stores the ID in MDC so it appears in all logs, and also returns it in the response header, making it easy to trace a single request across logs.
 
 
+## 6. Where we added logs
+**Controllers & Services**
+
+* Added INFO logs for key business actions (e.g., product created, order placed).
+
+* Rule: one log entry per main action → helps track normal flow.
+
+* Example:
+```Kotlin
+log.info { "User ${user.id} placed order ${order.id}" }
+```
+**GlobalExceptionHandler**
+
+* Logs all handled exceptions at ERROR level (with stacktrace).
+
+* Includes request path + correlationId for traceability.
+
+* Example log:
+```Kotlin
+2025-08-20 18:12:41.630 ERROR [0d74ac79-ffae-4b7a-bea0-1a65fb6f5f3b] t.h.exception.GlobalExceptionHandler - Exception at POST /api/address: Max 5 addresses allowed
+```
+## 7.Log Files Separation
+We configured two rolling log files via logback-spring.xml:
+
+* `application.log` → contains INFO, WARN (normal application flow).
+
+* `general.errors.log` → contains only ERROR (critical issues).
+
+This helps operations teams quickly find errors without being distracted by normal logs.
 
 
+## 8. Logback Configuration (`logback-spring.xml`)
+This file defines how logging works in our service. It controls:
 
+* where logs are stored
 
+* what log levels go into which file
 
+* how logs are rotated (archived)
 
+### Log directory
+```Kotlin
+<property name="LOG_DIR" value="logs" />
+```
+By default logs are written into a logs folder (relative to the project).
+On server (e.g., AWS EC2) we set an absolute path, like:
+```Kotlin
+<property name="LOG_DIR" value="/home/ubuntu/app/logs" />
+```
+### Log pattern
+```Kotlin
+<property name="PATTERN"
+          value="%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%X{correlationId}] %logger{36} - %msg%n"/>
+```
+* **Date/time** → 2025-08-20 14:12:45.123
 
+* **Level** → INFO, ERROR, etc.
 
+* **CorrelationId** → unique per request (from CorrelationIdFilter).
 
+* **Logger name** → class name (shortened to 36 chars).
+
+* **Message** → actual log text.
+
+### Application log (application.log)
+```Kotlin
+<appender name="APP" ...>
+```
+* Collects INFO and WARN logs (normal application flow).
+
+* Explicitly excludes ERROR, so errors won’t appear twice.
+
+* Rolling policy:
+
+    * Rotate daily and when file reaches 10MB.
+
+    * Keep 14 days of history.
+
+👉 Used for business events and operational monitoring.
+
+### Error log (`general.errors.log`)
+```Kotlin
+<appender name="ERR" ...>
+```
+* Collects only ERROR logs.
+
+* Rolling policy:
+
+    * Rotate daily and when file reaches 10MB.
+
+    * Keep 30 days of history.
+
+👉 Used for production troubleshooting (fast access to all failures without noise).
+
+### Loggers
+```Kotlin
+<logger name="techcourse.herobeans" level="INFO" additivity="false">
+    <appender-ref ref="APP"/>
+    <appender-ref ref="ERR"/>
+</logger>
+```
+* Our code (techcourse.herobeans package)
+
+   * Default level = `INFO`.
+
+   * Logs go to both **application.log** and **general.errors.log**.
+
+   * `additivity="false"` prevents duplication in parent loggers.
+```Kotlin
+<root level="WARN">
+    <appender-ref ref="APP"/>
+    <appender-ref ref="ERR"/>
+</root>
+```
+* All other **libraries/frameworks** (Spring, Hibernate, etc.).
+
+   * Default level = `WARN`.
+
+   * Means: we don’t log their `INFO` spam, but still see warnings & errors.\
+
+### Summary
+* application.log → **INFO** + **WARN**, main system events, short retention (14 days).
+
+* general.errors.log → **ERROR only**, long retention (30 days).
+
+* Logs are rotated automatically → no risk of filling disk.
+
+## Useful Links
+* [Spring Boot Logging Reference – official guide on logging setup, patterns, and configuration.](https://docs.spring.io/spring-boot/how-to/logging.html)
+* [Spring Boot How-To: Configure Logback – where and how to use logback-spring.xml](https://docs.spring.io/spring-boot/docs/2.1.8.RELEASE/reference/html/howto-logging.html)
+* [Logback Manual – full documentation on appenders, rolling policies, and configuration options.](https://howtodoinjava.com/logback/rollingfileappender/)
