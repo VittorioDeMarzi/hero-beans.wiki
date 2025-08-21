@@ -36,11 +36,11 @@
 ## Why did we chose MySQL?
 
 - With MySQL 8.0 (the version we chose for our RDS), the practical gap with PostgreSQL for locking + reads is not so big
-- Both support:
-- MVCC for non-blocking reads
-- Row-level pessimistic locks (FOR UPDATE, NOWAIT, SKIP LOCKED) -> a simple read is still possible on the last version of locked items and there is no dead-locks, because locked items are skipped
-- Differences still exist in granularity, deadlock handling, and concurrency performance — Postgres is more flexible and resilient under high contention
-- You would use PostgreSQL for example for a flight ticketing system, where there is a limited amount of seats and it is crucial to handle that, but for our small e-commerce, where we sell coffee and the stock is often updated and our local Berlin-business is small, we are not expecting such a high load and critical situations
+  - Both support:
+    - MVCC for non-blocking reads
+    - Row-level pessimistic locks (FOR UPDATE, NOWAIT, SKIP LOCKED) -> a simple read is still possible on the last version of locked items and there is no dead-locks, because locked items are skipped
+    - Differences still exist in granularity, deadlock handling, and concurrency performance — Postgres is more flexible and resilient under high contention
+    - You would use PostgreSQL for example for a flight ticketing system, where there is a limited amount of seats and it is crucial to handle that, but for our small e-commerce, where we sell coffee and the stock is often updated and our local Berlin-business is small, we are not expecting such a high load and critical situations
 
 ## Amazon RDS
 - tasks: managing time-consuming database administration tasks, including backups, upgrades, software patching, performance improvements, monitoring, scaling, and replication
