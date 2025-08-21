@@ -19,7 +19,6 @@
 - [Simple Logging](https://github.com/VittorioDeMarzi/hero-beans/wiki/Simple-Logging)
 - [PostgreSQL vs. MySQL](https://github.com/VittorioDeMarzi/hero-beans/wiki/PostrgeSQL-vs.-MySQL)
 - [Load Balancer Setup Guide](https://github.com/VittorioDeMarzi/hero-beans/wiki/Load-Balancer-Setup-Guide)
-- [CI Workflow — Detailed Documentation](https://github.com/VittorioDeMarzi/hero-beans/wiki/CI-Workflow-%E2%80%94-Detailed-Documentation)
 - [Env Variables in EC2](https://github.com/VittorioDeMarzi/hero-beans/wiki/Env-Variables-in-EC2)
 
 ---
