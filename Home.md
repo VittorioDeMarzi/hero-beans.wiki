@@ -3,10 +3,13 @@
 
 ---
 
-### Documentation
+### Documentation & Decisions
 - [`.env`](https://github.com/VittorioDeMarzi/hero-beans/wiki/Dotenv-Config) config
 - [Password Encoder](https://github.com/VittorioDeMarzi/hero-beans/wiki/PasswordEncoder-%E2%80%93-Secure-Password-Handling)
 - [Global Exception Handler](https://github.com/VittorioDeMarzi/hero-beans/wiki/Global-Exception-Handler)
+- [Delivery & Shipping](https://github.com/VittorioDeMarzi/hero-beans/wiki/Shipping-Delivery)
+- [Address](https://github.com/VittorioDeMarzi/hero-beans/wiki/Address)
+- [Entity IDs](https://github.com/VittorioDeMarzi/hero-beans/wiki/DB-IDs)
 - [Single Point of Failure](https://github.com/VittorioDeMarzi/hero-beans/wiki/SPOF-(Single-Point-of-Failure))
 - [C10k Problem](https://github.com/VittorioDeMarzi/hero-beans/wiki/C10k-problem)
 - [WebMvcConfigurer](https://github.com/VittorioDeMarzi/hero-beans/wiki/WebMvcConfigurer)
@@ -14,16 +17,15 @@
 - [CI Workflow](https://github.com/VittorioDeMarzi/hero-beans/wiki/CI-Workflow-%E2%80%94-Detailed-Documentation)
 - [Swagger OpenAPI for Hero Beans](https://github.com/VittorioDeMarzi/hero-beans/wiki/Swagger-OpenAPI-for-Hero-Beans)
 - [Simple Logging](https://github.com/VittorioDeMarzi/hero-beans/wiki/Simple-Logging)
+- [PostgreSQL vs. MySQL](https://github.com/VittorioDeMarzi/hero-beans/wiki/PostrgeSQL-vs.-MySQL)
+
 ---
 
-### Conventions & Decisions
+### Conventions
 
 - [Ground Rules 1.0](https://github.com/VittorioDeMarzi/hero-beans/wiki/Ground-Rules-1.0)
 - [Daily meetings](https://github.com/VittorioDeMarzi/hero-beans/wiki/Daily-Meetings)<br>
 - [Decisions](https://github.com/VittorioDeMarzi/hero-beans/wiki/Decision)
-- [Delivery & Shipping](https://github.com/VittorioDeMarzi/hero-beans/wiki/Shipping-Delivery)
-- [Address](https://github.com/VittorioDeMarzi/hero-beans/wiki/Address)
-- [Entity IDs](https://github.com/VittorioDeMarzi/hero-beans/wiki/DB-IDs)
 
 ---
 
