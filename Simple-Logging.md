@@ -31,14 +31,14 @@ This page provides a guide for setting up and using logging in our `Kotlin + Spr
 
 * root = INFO → shows all INFO, WARN, ERROR from Spring, Hibernate, libraries.
 
-* techcourse.herobeans = INFO → your code logs INFO as well.
-👉 Result: verbose logs, good for debugging, you can see requests and responses.
+* techcourse.herobeans = INFO.
+👉 Result: verbose logs, good for debugging, we can see requests and responses.
 
 ### 🔹 Prod (production)
 
 * root = WARN → external libraries log only WARN and ERROR.
 
-* techcourse.herobeans = INFO → your services still log business INFO (e.g., “Checkout started”, “Order created”).
+* techcourse.herobeans = INFO → our services still log business INFO (e.g., “Checkout started”, “Order created”).
 
 * org.hibernate = ERROR → Hibernate logs only errors, no SQL noise.
 👉 Result: clean logs — only your info messages plus important warnings/errors.
@@ -48,7 +48,7 @@ This page provides a guide for setting up and using logging in our `Kotlin + Spr
 * root = WARN
 
 * techcourse.herobeans = INFO
-👉 Result: tests are not spammed by framework logs, but your INFO is still visible — useful for debugging tests.
+👉 Result: tests are not spammed by framework logs, but  INFO is still visible — useful for debugging tests.
 
 ## **3. Dependencies**
 Spring Boot already includes SLF4J + Logback for logging.
