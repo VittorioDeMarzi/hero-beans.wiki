@@ -22,22 +22,42 @@ This page provides a guide for setting up and using logging in our `Kotlin + Spr
 
 **Do not log:** passwords, tokens, secrets.
 
+### Log Levels (from lowest to highest):
+`TRACE < DEBUG < INFO < WARN < ERROR`
+
+👉 The higher the level, the fewer messages will appear in the logs.
+
+### 🔹 Dev (local development)
+
+* root = INFO → shows all INFO, WARN, ERROR from Spring, Hibernate, libraries.
+
+* techcourse.herobeans = INFO → your code logs INFO as well.
+👉 Result: verbose logs, good for debugging, you can see requests and responses.
+
+### 🔹 Prod (production)
+
+* root = WARN → external libraries log only WARN and ERROR.
+
+* techcourse.herobeans = INFO → your services still log business INFO (e.g., “Checkout started”, “Order created”).
+
+* org.hibernate = ERROR → Hibernate logs only errors, no SQL noise.
+👉 Result: clean logs — only your info messages plus important warnings/errors.
+
+### 🔹 Test (unit/integration tests)
+
+* root = WARN
+
+* techcourse.herobeans = INFO
+👉 Result: tests are not spammed by framework logs, but your INFO is still visible — useful for debugging tests.
+
 ## **3. Dependencies**
-Spring Boot already brings SLF4J + Logback. Optionally add Kotlin Logging for nicer syntax.
+Spring Boot already includes SLF4J + Logback for logging.
+We additionally use Kotlin Logging for more concise and Kotlin-friendly syntax.
 ```Kotlin
 dependencies {
-implementation("io.github.microutils:kotlin-logging-jvm:3.0.5")
+    implementation("io.github.microutils:kotlin-logging-jvm:3.0.5")
 }
-```
 
-## **4. Base configuration** (`application.properties`)
-```Kotlin
-# Global level
-logging.level.root=INFO
-# Our package (adjust)
-logging.level.com.example=DEBUG
-# Console pattern with MDC map
-logging.pattern.console=%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level %logger{36} - %msg%n
 ```
 
 ## 5. Using Kotlin Logging
