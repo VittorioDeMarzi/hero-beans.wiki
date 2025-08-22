@@ -1,6 +1,12 @@
 ## Description
 This page explains how we wired **springdoc-openapi** (Swagger UI) in the project, how to add tags, configure JWT bearer auth for the “Authorize” button and how to use the UI day-to-day.
 
+* **Live documentation**. Annotations in controllers automatically generate a Swagger-UI page with all endpoints, their parameters, models, and examples.
+
+* **Quick testing**. You can send requests directly from the browser (no need for Postman): add a token, request body, and see the response.
+
+* **Clear security**. It shows where bearerAuth is required.
+
 ## 1. Dependency
 ```Kotlin
 implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:2.8.6")
