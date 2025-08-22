@@ -1,4 +1,5 @@
-* [ ] Implement core features (2–3 essential API endpoints)
+* [x] Set up CI from previous Sprint (Github Actions)
+* [x] Implement core features (2–3 essential API endpoints)
   - [x] Coupon -> welcome coupon & e-mail
   - [x] Filtering
   - [x] (Payment)
