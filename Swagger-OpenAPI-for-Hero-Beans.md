@@ -5,6 +5,8 @@ This page explains how we wired **springdoc-openapi** (Swagger UI) in the projec
 
 * **Quick testing**. You can send requests directly from the browser (no need for Postman): add a token, request body, and see the response.
 
+* **Onboarding and support**. New developers don’t need to dig into the code — the whole API is visible right away.
+
 * **Clear security**. It shows where bearerAuth is required.
 
 ## 1. Dependency
