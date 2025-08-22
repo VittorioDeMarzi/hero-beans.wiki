@@ -26,7 +26,7 @@
   - Shipping fee
   - Total
 
-```
+```kotlin
 data class Address(
     val street: String,
     val postalCode: String,
