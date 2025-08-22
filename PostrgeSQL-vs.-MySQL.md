@@ -34,7 +34,8 @@
 - supports custom enumerated data type
 
 ## Why did we chose MySQL?
-
+- We use InnoDB and it offers ACID compliance
+- We don't need enhanced features like complex indexing, custom data/enum types, storing objects in columns or inheriting from one table to another
 - With MySQL 8.0 (the version we chose for our RDS), the practical gap with PostgreSQL for locking + reads is not so big
   - Both support:
     - MVCC for non-blocking reads
@@ -43,6 +44,18 @@
     - You would use PostgreSQL for example for a flight ticketing system, where there is a limited amount of seats and it is crucial to handle that, but for our small e-commerce, where we sell coffee and the stock is often updated and our local Berlin-business is small, we are not expecting such a high load and critical situations
 
 ## Amazon RDS
+~: Amazon RDS (Relational Database Service) is a managed database service provided by AWS that makes it easy to set up, operate, and scale relational databases in the cloud
 - tasks: managing time-consuming database administration tasks, including backups, upgrades, software patching, performance improvements, monitoring, scaling, and replication
+
+### What does it do?
+* Provisioning: Creates and configures database instances automatically.
+* Maintenance: Handles OS patching, database patching, and upgrades.
+* Backup: Provides automated backups, snapshots, and point-in-time recovery.
+* Scaling: Supports vertical scaling (bigger instance) and read replicas for horizontal scaling (read-heavy apps).
+* Monitoring: Integrated with Amazon CloudWatch for metrics and alarms.
+* High Availability: Offers Multi-AZ deployment for failover and durability.
+* Security: Supports encryption (at rest and in transit) and integrates with IAM for access control.
+
+### Our initial setup
 
 
