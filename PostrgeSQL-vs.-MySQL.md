@@ -36,6 +36,8 @@
 ## Why did we chose MySQL?
 - We use InnoDB and it offers ACID compliance
 <img width="390" height="104" alt="Screenshot 2025-08-21 at 17 47 29" src="https://github.com/user-attachments/assets/d9adbc6b-8ed3-42d8-8857-5535b71d4c5d" />
+
+- MySQL offers faster read operations -> single process for multiple users
 - We don't need enhanced features like complex indexing, custom data/enum types, storing objects in columns or inheriting from one table to another
 - With MySQL 8.0 (the version we chose for our RDS), the practical gap with PostgreSQL for locking + reads is not so big
   - Both support:
