@@ -18,6 +18,7 @@ What is [Hero Beans' Concept](https://github.com/VittorioDeMarzi/hero-beans/wiki
 - [Swagger OpenAPI for Hero Beans](https://github.com/VittorioDeMarzi/hero-beans/wiki/Swagger-OpenAPI-for-Hero-Beans)
 - [Simple Logging](https://github.com/VittorioDeMarzi/hero-beans/wiki/Simple-Logging)
 - [PostgreSQL vs. MySQL](https://github.com/VittorioDeMarzi/hero-beans/wiki/PostrgeSQL-vs.-MySQL)
+- [Preventing accidental table drops](https://github.com/VittorioDeMarzi/hero-beans/wiki/Preventing-accidental-table-drops)
 - [Load Balancer Setup Guide](https://github.com/VittorioDeMarzi/hero-beans/wiki/Load-Balancer-Setup-Guide)
 - [Env Variables in EC2](https://github.com/VittorioDeMarzi/hero-beans/wiki/Env-Variables-in-EC2)
 
