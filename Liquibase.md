@@ -1,3 +1,16 @@
+### **Prerequisites** ✅
+
+  * You have IntelliJ IDEA Ultimate with the **JPA Buddy** plugin installed.
+  * The `liquibase-core` dependency is added to your project (e.g., in `build.gradle`).
+  * Your application is connected to an **empty database** (no schema or tables) via your `application.properties` file.
+  * You are familiar with the concepts shown in the video: [[Use Liquibase with JPA/Hibernate entities in IntelliJ IDEA](https://www.youtube.com/watch?v=26qri-FIwWo)](https://www.youtube.com/watch?v=26qri-FIwWo).
+
+-----
+
+## **A Designer-First Guide to Database Migrations with JPA Buddy & Liquibase**
+
+This documentation will guide you through managing your database schema by first modeling it visually in the JPA Designer.
+
 ## **1. Generating the Initial Schema** 📜
 
 First, we'll generate the initial database schema from your existing JPA entities. This process compares your entity definitions with the empty database and creates the necessary SQL to match them.
@@ -43,11 +56,20 @@ The master changelog is the main entry point for Liquibase. It includes all othe
     <include file="db/changelog/01-initial-schema.xml"/>
     ```
 
-4.  **Configure `application.properties`**: Make sure your `application.properties` (or `.yml`) file is configured to use the master changelog.
+4.  **Configure `application.properties`**: It's crucial to configure your `application.properties` (or `.yml`) file correctly. This ensures that Liquibase is in full control of the database schema and avoids conflicts with Hibernate.
 
     ```properties
+    # Disable Hibernate's automatic schema management (e.g., create, update, create-drop).
+    # This gives Liquibase exclusive control over the DB schema.
+    spring.jpa.hibernate.ddl-auto=none
+
+    # Explicitly enable Liquibase (this is the default, but it's good practice to set it).
+    spring.liquibase.enabled=true
+
+    # Tell Liquibase where to find the main changelog file.
     spring.liquibase.change-log=classpath:db/changelog/master.xml
     ```
+-----
 
 At this point, when you run your application, Liquibase will read the `master.xml` file, find the included `01-initial-schema.xml`, and execute it to create your database tables.
 
