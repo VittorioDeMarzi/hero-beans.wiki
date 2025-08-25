@@ -3,7 +3,7 @@
   * You have IntelliJ IDEA Ultimate with the **JPA Buddy** plugin installed.
   * The `liquibase-core` dependency is added to your project (e.g., in `build.gradle`).
   * Your application is connected to an **empty database** (no schema or tables) via your `application.properties` file.
-  * You are familiar with the concepts shown in the video: [[Use Liquibase with JPA/Hibernate entities in IntelliJ IDEA](https://www.youtube.com/watch?v=26qri-FIwWo)](https://www.youtube.com/watch?v=26qri-FIwWo).
+  * You are familiar with the concepts shown in the video: [Use Liquibase with JPA/Hibernate entities in IntelliJ IDEA](https://www.youtube.com/watch?v=26qri-FIwWo)
 
 -----
 
