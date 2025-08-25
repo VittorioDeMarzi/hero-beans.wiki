@@ -1,5 +1,5 @@
-### Our Concept
-1. What is [Hero Beans' Concept](https://github.com/VittorioDeMarzi/hero-beans/wiki/Concept)?
+### Hero Beans Concept
+What is [Hero Beans' Concept](https://github.com/VittorioDeMarzi/hero-beans/wiki/Concept)?
 
 ---
 
