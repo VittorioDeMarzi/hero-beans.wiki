@@ -22,6 +22,7 @@ What is [Hero Beans' Concept](https://github.com/VittorioDeMarzi/hero-beans/wiki
 - [Liquibase](https://github.com/VittorioDeMarzi/hero-beans/wiki/Liquibase)
 - [Load Balancer Setup Guide](https://github.com/VittorioDeMarzi/hero-beans/wiki/Load-Balancer-Setup-Guide)
 - [Env Variables in EC2](https://github.com/VittorioDeMarzi/hero-beans/wiki/Env-Variables-in-EC2)
+- [Monitoring Dashboard Documentation ] (https://github.com/VittorioDeMarzi/hero-beans/wiki/Monitoring-Dashboard-Documentation)
 
 ---
 
